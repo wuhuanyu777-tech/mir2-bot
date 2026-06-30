@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.whl
+
+# Build artifacts (PyInstaller)
+build/
+dist/
+*.spec
+!build_exe.spec
+
+# Runtime / auto-generated
+crash.log
+scan_*.txt
+搜索结果.txt
+test_admin.txt
+scan_debug.txt
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Config (keep template, ignore local edits)
+# settings.ini is versioned as a template — edit freely
